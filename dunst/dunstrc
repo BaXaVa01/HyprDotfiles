@@ -1,0 +1,47 @@
+[global]
+    # --- Posición y Tamaño ---
+    origin = top-right
+    offset = 20x50
+    width = 380          # Más ancho para que quepa texto e imagen
+ #   height = 100         # Altura mínima para acomodar la carátula
+    notification_limit = 5
+
+    # --- IMAGEN / ICONO (La parte clave) ---
+    icon_position = right   # ¡Imagen a la derecha!
+    max_icon_size = 120     # Tamaño grande para la carátula (Album Art)
+    scale = 0               # No escalar automáticamente si no es necesario
+    text_icon_padding = 20  # Espacio entre el texto y la imagen
+
+    # --- Texto ---
+    font = JetBrains Mono Nerd Font 10
+    markup = yes
+    format = "<b>%s</b>\n%b" 
+    alignment = left
+    vertical_alignment = center # Centrar texto verticalmente respecto a la imagen
+    word_wrap = yes
+    ellipsize = middle
+    padding = 15
+    horizontal_padding = 15
+
+    # --- Estilo Visual (Copiando tu imagen) ---
+    frame_width = 2           # Borde visible
+    frame_color = "#DCDCDC"   # Borde blanco/gris claro
+    corner_radius = 0         # Cuadrado (o ponle 8 si quieres un poco de curva)
+    transparency = 5          # Casi sólido, muy poca transparencia
+
+    # --- Colores (Estilo Dark/Monocromo de la foto) ---
+    background = "#101010"    # Fondo casi negro
+    foreground = "#E0E0E0"    # Texto gris claro
+
+[urgency_low]
+    background = "#101010CC"
+    foreground = "#888888"    # Texto más oscuro para cosas sin importancia
+
+[urgency_normal]
+    background = "#101010CC"
+    foreground = "#E0E0E0"
+
+[urgency_critical]
+    background = "#101010CC"
+    foreground = "#FF5555"    # Texto rojo para errores
+    frame_color = "#FF5555"   # Borde rojo

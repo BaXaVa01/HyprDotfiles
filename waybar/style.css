@@ -1,0 +1,197 @@
+/* 1. IMPORTAR COLORES DE WAL */
+@import "/home/baxava/.cache/wal/colors-waybar.css";
+
+/* Configuración Global */
+* {
+  font-family: "CaskaydiaCove Nerd Font", "Font Awesome 6 Free", "Font Awesome 6 Free Solid";
+  font-weight: bold;
+  font-size: 16px;
+  color: @foreground; /* Usa el color de texto de wal */
+}
+
+#waybar {
+  background-color: rgba(0, 0, 0, 0);
+  border: none;
+  box-shadow: none;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Módulos Izquierda / Ventana */
+#workspaces,
+#window,
+#tray,
+#mpris {
+  /* Usamos el fondo de wal con 30% de opacidad (como tenías antes) */
+  background-color: alpha(@background, 0.3);
+  padding: 5px 6px;
+  margin-top: 9px;
+  margin-left: 6px;
+  margin-right: 6px;
+  border-radius: 15px;
+  border-width: 0px;
+}
+
+/* Módulos Derecha (Reloj, Red, etc.) */
+#clock,
+#custom-power {
+  /* Fondo de wal con 90% de opacidad */
+  background-color: alpha(@background, 0.9);
+  margin-top: 6px;
+  margin-left: 8px;
+  border-radius: 10px 10px 10px 10px;
+  border-width: 0px;
+}
+
+#network,
+#custom-lock {
+  background-color: alpha(@background, 0.9);
+  margin-top: 6px;
+  margin-left: 6px;
+  padding: 4px 2px;
+  border-radius: 10px 0 0 10px;
+  border-width: 0px;
+}
+
+#custom-reboot,
+#bluetooth,
+#battery,
+#pulseaudio,
+#backlight,
+#custom-temperature
+{
+  background-color: alpha(@background, 0.9);
+  margin-top: 6px;
+  padding: 4px 2px;
+  border-width: 0px;
+}
+
+#memory {
+  background-color: alpha(@background, 0.9);
+  margin-top: 6px;
+  padding: 4px 2px;
+  border-width: 0px;
+  margin-left: 8px;
+  border-radius: 10px 10px 10px 10px;
+}
+
+#cpu {
+  background-color: alpha(@background, 0.9);
+  margin-top: 6px;
+  padding: 4px 2px;
+  border-width: 0px; /* Corregido de 9px a 0px para consistencia */
+  margin-right: 8px;
+  border-radius: 0 10px 10px 0;
+}
+
+#custpm-temperature.critical,
+#pulseaudio.muted {
+  color: @color1; /* Color rojo generado por wal */
+  padding-top: 0;
+}
+
+/* Efecto Hover (Pasar el mouse) */
+#bluetooth:hover,
+#network:hover,
+#backlight:hover,
+#battery:hover,
+#pulseaudio:hover,
+#custom-temperature:hover,
+#memory:hover,
+#cpu:hover,
+#clock:hover,
+#custom-lock:hover,
+#custom-reboot:hover,
+#custom-power:hover,
+#window:hover,
+#mpris:hover {
+  /* Usamos el color secundario (grisaceo) de wal con transparencia */
+  background-color: alpha(@cursor, 0.9);
+}
+
+/* --- Espacios de Trabajo (Workspaces) --- */
+#workspaces button:hover {
+  background-color: rgba(0,0,0,0);
+  padding: 2px 8px;
+  margin: 0 2px;
+  border-radius: 10px;
+  color: @color4; /* Se ilumina con el color acento al pasar mouse */
+}
+
+#workspaces button.active {
+  background-color: @color4; /* El AZUL/ACENTO principal de tu fondo */
+  color: @background;        /* Texto oscuro para contraste */
+  padding: 2px 8px;
+  margin: 0 2px;
+  border-radius: 10px;
+}
+
+/* Botones inactivos */
+#workspaces button {
+  background: transparent;
+  border: none;
+  color: @color8; /* Gris generado por wal */
+  padding: 2px 8px;
+  margin: 0 2px;
+  font-weight: bold;
+}
+
+#window {
+  font-weight: 500;
+  font-style: italic;
+
+}
+
+/* --- ASIGNACIÓN DE COLORES DE WAL --- */
+
+/* 1. Reloj (Usamos el Color 4 - Azul/Acento) */
+#clock {
+    color: @color4;
+    background-color: alpha(@background, 0.9);
+}
+
+/* 2. Red (Usamos Color 5 - Cyan/Morado según el tema) */
+#network {
+    color: @color5;
+    background-color: alpha(@background, 0.9);
+}
+
+/* 3. Audio (Usamos Color 2 - Verde/Teal) */
+#pulseaudio {
+    color: @color2;
+    background-color: alpha(@background, 0.9);
+}
+
+/* 4. Batería (Color 3 - Amarillo/Naranja) */
+#battery {
+    color: @color3;
+    background-color: alpha(@background, 0.9);
+}
+#battery.charging {
+    color: @color2; /* Verde cuando carga */
+}
+#battery.warning {
+    color: @color1; /* Rojo/Naranja en warning */
+}
+
+/* 5. Botones Custom (Power, Lock) */
+#custom-power {
+    color: @color1; /* Rojo urgente */
+    background-color: alpha(@background, 0.9);
+}
+
+#custom-lock {
+    color: @color6;
+    background-color: alpha(@background, 0.9);
+}
+
+#backlight {
+    color: @color3; /* Amarillo brillante */
+    background-color: alpha(@background, 0.9);
+}
+
+/* 6. El reproductor de música */
+#mpris {
+    color: @color4;
+    background-color: alpha(@background, 0.9);
+}

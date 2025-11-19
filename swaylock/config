@@ -1,0 +1,29 @@
+# --- Estilo de Bloqueo de Pantalla (Tema Catppuccin) ---
+
+# Color de fondo (El color que verás en la pantalla)
+background=#1E1E2E
+
+# Fuentes y Tamaño
+font-size=16
+font=JetBrains Mono Nerd Font
+
+# --- Indicador de Contraseña ---
+# Radio del círculo de contraseña
+indicator-radius=100
+indicator-thickness=7
+
+# Color del anillo de espera
+ring-color=#585B70 
+
+# Color de las teclas presionadas
+key-hl-color=#89B4FA
+
+# Color de las teclas de borrar (Backspace)
+bs-hl-color=#F38BA8
+
+# Color del texto (pista de usuario/error)
+text-color=#CDD6F4
+
+# El color del círculo cuando el indicador está inactivo
+indicator-idle-visible
+indicator-background-color=#585B70
